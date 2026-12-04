@@ -33,4 +33,9 @@ framing, zoom, presets, picture and audio settings from the terminal.\
 live preview.\
 [Repository](https://github.com/hellwand/obsbot4linux-dux) · [Releases](https://github.com/hellwand/obsbot4linux-dux/releases)
 
+**obsbot4linux-updater**: installs official OBSBOT firmware on the camera from Linux, without OBSBOT Center or
+Windows. Works with or without obsbot4linux running. Unofficial: a failed update can leave the camera unusable.\
+[Firmware updates](https://hellwand.github.io/obsbot4linux/#firmware) ·
+[Repository](https://github.com/hellwand/obsbot4linux-updater)
+
 Unofficial community tools, not affiliated with the camera's maker. OBSBOT is a trademark of its owner.
