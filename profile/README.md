@@ -7,6 +7,10 @@ Open source tools for Linux desktops and home labs.
 A fleet manager for [Tasmota](https://tasmota.github.io/) devices: backups and restore, a settings policy
 with one-click compliance, safe bulk firmware updates, MQTT, notifications and SSO. Self-hosted, no cloud.
 
+Optional: **tasmofleet-builder**, a container that builds your own Tasmota images from your build files
+(user_config_override.h, PlatformIO settings, CA headers) and hands them to TasmoFleet for the update. Off unless you set it up.
+[Builder docs](https://github.com/hellwand/tasmofleet/blob/main/docs/firmware-builder.md)
+
 [Website](https://hellwand.github.io/tasmofleet/) · [Live demo](https://hellwand.github.io/tasmofleet/demo/) ·
 [Repository](https://github.com/hellwand/tasmofleet) · [Releases](https://github.com/hellwand/tasmofleet/releases) ·
 [Discussions](https://github.com/hellwand/tasmofleet/discussions)
