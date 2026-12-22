@@ -11,11 +11,20 @@
 
 <p align="center">
   <a href="https://hellwand.github.io/">Website</a> ·
+  <a href="#how-we-build">How we build</a> ·
   <a href="#tasmofleet">TasmoFleet</a> ·
   <a href="#nova">NOVA</a> ·
-  <a href="#obsbot-on-linux">OBSBOT on Linux</a> ·
-  <a href="#how-we-build">How we build</a>
+  <a href="#obsbot-on-linux">OBSBOT on Linux</a>
 </p>
+
+---
+
+## How we build
+
+- **Your network, your data.** No cloud accounts and no relays: the tools talk to your own devices and servers.
+- **Nothing changes on its own.** Background work only reads. A setting, an update or a flash happens when you start it.
+- **Tested on real hardware.** Support levels say what was checked on a real unit, and the evidence is written down.
+- **Verifiable releases.** Signed commits, checksums and pinned signing keys tie every download to its source.
 
 ---
 
@@ -73,13 +82,6 @@ from the terminal or from your desktop bar.
 
 **[Website](https://hellwand.github.io/obsbot4linux/)** · [Install](https://hellwand.github.io/obsbot4linux/#install) ·
 [Firmware updates](https://hellwand.github.io/obsbot4linux/#firmware) · [Issues](https://github.com/hellwand/obsbot4linux/issues)
-
-## How we build
-
-- **Your network, your data.** No cloud accounts and no relays: the tools talk to your own devices and servers.
-- **Nothing changes on its own.** Background work only reads. A setting, an update or a flash happens when you start it.
-- **Tested on real hardware.** Support levels say what was checked on a real unit, and the evidence is written down.
-- **Verifiable releases.** Signed commits, checksums and pinned signing keys tie every download to its source.
 
 ---
 
