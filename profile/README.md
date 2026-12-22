@@ -14,7 +14,8 @@
   <a href="#how-we-build">How we build</a> ·
   <a href="#tasmofleet">TasmoFleet</a> ·
   <a href="#nova">NOVA</a> ·
-  <a href="#obsbot-on-linux">OBSBOT on Linux</a>
+  <a href="#obsbot-on-linux">OBSBOT on Linux</a> ·
+  <a href="#8bitdo4linux">8bitdo4linux</a>
 </p>
 
 ---
@@ -83,7 +84,21 @@ from the terminal or from your desktop bar.
 **[Website](https://hellwand.github.io/obsbot4linux/)** · [Install](https://hellwand.github.io/obsbot4linux/#install) ·
 [Firmware updates](https://hellwand.github.io/obsbot4linux/#firmware) · [Issues](https://github.com/hellwand/obsbot4linux/issues)
 
+## <img src="https://hellwand.github.io/8bitdo4linux/assets/favicon.svg" width="28" height="28" alt=""> 8bitdo4linux
+
+**Configure 8BitDo controllers on Linux, without the vendor's Windows software**, first model the Ultimate 2 Wireless:
+battery in UPower, three profiles with button mapping (back paddles included), sticks, lighting and calibration, from a
+desktop app or the command line.
+
+[![Release](https://img.shields.io/github/v/release/hellwand/8bitdo4linux?sort=semver&label=release&color=6b3fb4)](https://github.com/hellwand/8bitdo4linux/releases)
+[![License: GPL-3.0-or-later](https://img.shields.io/github/license/hellwand/8bitdo4linux?color=6b3fb4)](https://github.com/hellwand/8bitdo4linux/blob/main/LICENSE)
+
+<a href="https://hellwand.github.io/8bitdo4linux/"><img src="https://hellwand.github.io/8bitdo4linux/assets/buttons.png" width="560" alt="The 8bitdo4linux app: the Buttons page with the back view of the controller and the list of buttons"></a>
+
+**[Website](https://hellwand.github.io/8bitdo4linux/)** · [Install](https://hellwand.github.io/8bitdo4linux/#install) ·
+[Releases](https://github.com/hellwand/8bitdo4linux/releases) · [Issues](https://github.com/hellwand/8bitdo4linux/issues)
+
 ---
 
-<sub>Unofficial community tools. Tasmota, Unraid® and OBSBOT are trademarks of their owners; hellwand is not
+<sub>Unofficial community tools. Tasmota, Unraid®, OBSBOT and 8BitDo are trademarks of their owners; hellwand is not
 affiliated with them.</sub>
