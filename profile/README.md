@@ -96,7 +96,7 @@ desktop app or the command line.
 <a href="https://hellwand.github.io/8bitdo4linux/"><img src="https://hellwand.github.io/8bitdo4linux/assets/buttons.png" width="560" alt="The 8bitdo4linux app in a dark theme: the Buttons page with the controller picture and the list of buttons"></a>
 
 **[Website](https://hellwand.github.io/8bitdo4linux/)** · [Install](https://hellwand.github.io/8bitdo4linux/#install) ·
-[Releases](https://github.com/hellwand/8bitdo4linux/releases) · [Issues](https://github.com/hellwand/8bitdo4linux/issues)
+[Repository](https://github.com/hellwand/8bitdo4linux) · [Releases](https://github.com/hellwand/8bitdo4linux/releases) · [Issues](https://github.com/hellwand/8bitdo4linux/issues)
 
 ---
 
